@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>🏡 1F 房屋格局與家具自由擺放設計家 v3.5 (40坪・和室・樓中樓・電捲門軌道門)</title> <!-- [R2-3d] -->
+  <title>🏡 1F 房屋裝潢＋雙貓小遊戲 V14｜A&I 聲影手札</title> <!-- [F7] -->
+  <meta name="description" content="在瀏覽器裡布置 40 坪的家，看咪和花兩隻 3D 貓自己吃飯、睡覺、追雷射筆。免安裝，電腦手機都能玩。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="1F 房屋裝潢＋雙貓小遊戲｜A&I 聲影手札">
+  <meta property="og:description" content="布置一個家，讓咪和花住進來。免安裝，電腦手機都能玩。">
+  <meta property="og:image" content="https://matt9688-cmyk.github.io/3d-house-planner-with-cats/og-image.png">
+  <meta property="og:url" content="https://matt9688-cmyk.github.io/3d-house-planner-with-cats/">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- [P2-2] Three.js / OrbitControls 已改為 npm 本機 ES Module 打包 -->
   <style id="fontawesome-subset">
 /* [P1-7] Font Awesome 6.4.0 Solid 子集（僅含頁面使用的 82 個 Free 圖示）*/
@@ -163,7 +170,7 @@
   }
 })();
 const PING_PER_M2 = 0.3025;
-const APP_VERSION = "3.5";
+const APP_VERSION = "V14";
 const AUTOSAVE_KEY = "1F_HousePlanner_v3_autosave";
 const PROJECT_SAVE_VERSION = "3.1";
 const SUPPORTED_PROJECT_VERSIONS = ["2.0", "3.0", "3.1"];
@@ -24007,9 +24014,9 @@ function initResizeListener() {
   });
 }
 function initVersionBadge() {
-  document.title = `🏡 1F 房屋格局與家具自由擺放設計家 v${APP_VERSION} (40坪・和室・樓中樓・電捲門軌道門)`;
+  document.title = `🏡 1F 房屋裝潢＋雙貓小遊戲 ${APP_VERSION}｜A&I 聲影手札`;
   const _verBadgeEl = document.querySelector("header h1 span");
-  if (_verBadgeEl) _verBadgeEl.textContent = `v${APP_VERSION} 40坪`;
+  if (_verBadgeEl) _verBadgeEl.textContent = `${APP_VERSION} 40坪`;
 }
 function syncWallInspectorFields(w2) {
   document.getElementById("propWallName").value = w2.name;
@@ -25779,8 +25786,8 @@ const LANG_STORAGE_KEY = "1F_HousePlanner_lang";
 appState.lang = localStorage.getItem(LANG_STORAGE_KEY) || "zh-TW";
 const I18N_ZH_TO_EN = {
   "1F 房屋格局與家具擺放家": "1F House & Furniture Planner",
-  [`v${APP_VERSION} 40坪`]: `v${APP_VERSION} 40-Ping`,
-  // [R2-3d]
+  [`${APP_VERSION} 40坪`]: `${APP_VERSION} 40-Ping`,
+  // [F7]
   "選取": "Select",
   "畫牆": "Draw Wall",
   "房間": "Room",
@@ -26111,7 +26118,7 @@ function initIOEvents() {
   });
   document.getElementById("btnExport3D").addEventListener("click", () => {
     scene.updateMatrixWorld(true);
-    let objContent = `# 1F House Layout & Mezzanine Full 3D Model v${APP_VERSION}
+    let objContent = `# 1F House Layout & Mezzanine Full 3D Model ${APP_VERSION}
 
 `;
     let vOffset = 1;
@@ -26731,7 +26738,7 @@ registerDebugGlobals();</script>
           1F 房屋格局與家具擺放家
           <!-- [R2-3d] -->
           <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 shrink-0">
-            v3.5 40坪
+            V14 40坪
           </span>
         </h1>
         <p class="hidden 2xl:block text-[10px] text-slate-400 truncate">單邊拉牆・尺寸調色・和室塌塌米・木樓中樓與木梯・電捲門軌道門</p>
