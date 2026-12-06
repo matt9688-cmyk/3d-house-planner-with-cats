@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>🏡 1F 房屋裝潢＋雙貓小遊戲 V14｜A&I 聲影手札</title> <!-- [F7] -->
+  <title>🏡 1F 房屋裝潢＋雙貓小遊戲｜A&I 聲影手札</title> <!-- [F7b] -->
   <meta name="description" content="在瀏覽器裡布置 40 坪的家，看咪和花兩隻 3D 貓自己吃飯、睡覺、追雷射筆。免安裝，電腦手機都能玩。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="1F 房屋裝潢＋雙貓小遊戲｜A&I 聲影手札">
@@ -170,7 +170,7 @@
   }
 })();
 const PING_PER_M2 = 0.3025;
-const APP_VERSION = "V14";
+const APP_VERSION = "V15";
 const AUTOSAVE_KEY = "1F_HousePlanner_v3_autosave";
 const PROJECT_SAVE_VERSION = "3.1";
 const SUPPORTED_PROJECT_VERSIONS = ["2.0", "3.0", "3.1"];
@@ -24014,9 +24014,9 @@ function initResizeListener() {
   });
 }
 function initVersionBadge() {
-  document.title = `🏡 1F 房屋裝潢＋雙貓小遊戲 ${APP_VERSION}｜A&I 聲影手札`;
+  document.title = "🏡 1F 房屋裝潢＋雙貓小遊戲｜A&I 聲影手札";
   const _verBadgeEl = document.querySelector("header h1 span");
-  if (_verBadgeEl) _verBadgeEl.textContent = `${APP_VERSION} 40坪`;
+  if (_verBadgeEl) _verBadgeEl.textContent = "40坪";
 }
 function syncWallInspectorFields(w2) {
   document.getElementById("propWallName").value = w2.name;
@@ -25786,8 +25786,8 @@ const LANG_STORAGE_KEY = "1F_HousePlanner_lang";
 appState.lang = localStorage.getItem(LANG_STORAGE_KEY) || "zh-TW";
 const I18N_ZH_TO_EN = {
   "1F 房屋格局與家具擺放家": "1F House & Furniture Planner",
-  [`${APP_VERSION} 40坪`]: `${APP_VERSION} 40-Ping`,
-  // [F7]
+  "40坪": "40-Ping",
+  // [F7b]
   "選取": "Select",
   "畫牆": "Draw Wall",
   "房間": "Room",
@@ -26738,7 +26738,7 @@ registerDebugGlobals();</script>
           1F 房屋格局與家具擺放家
           <!-- [R2-3d] -->
           <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 shrink-0">
-            V14 40坪
+            40坪
           </span>
         </h1>
         <p class="hidden 2xl:block text-[10px] text-slate-400 truncate">單邊拉牆・尺寸調色・和室塌塌米・木樓中樓與木梯・電捲門軌道門</p>
